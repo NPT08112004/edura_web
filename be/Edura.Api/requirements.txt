@@ -1,0 +1,16 @@
+flask
+pymongo
+pyjwt
+python-dotenv
+werkzeug
+boto3
+pdfplumber
+google-genai
+flasgger
+flask-cors
+python-docx
+docx2txt
+Pillow
+requests
+flask-socketio
+eventlet
